@@ -13,3 +13,5 @@ https://www.google.com/search?q=.cfg&rlz=1C1GCEU_pt-BRAO991AO991&oq=.cfg&aqs=chr
 https://www.geeksforgeeks.org/how-to-follow-links-with-python-scrapy/
 
 https://docs.scrapy.org/en/latest/topics/logging.html
+
+https://api.akeneo.com/files/Akeneo%20PIM%20API.postman_collection.json
